@@ -1,0 +1,88 @@
+[  0%] Built target _catkin_empty_exported_target
+[  0%] Built target roscpp_generate_messages_lisp
+[  0%] Built target roscpp_generate_messages_eus
+[  0%] Built target tf2_msgs_generate_messages_nodejs
+[  0%] Built target actionlib_generate_messages_lisp
+[  0%] Built target actionlib_msgs_generate_messages_py
+[  0%] Built target rosgraph_msgs_generate_messages_nodejs
+[  0%] Built target actionlib_generate_messages_cpp
+[  0%] Built target std_msgs_generate_messages_py
+[  0%] Built target actionlib_generate_messages_py
+[  0%] Built target nav_msgs_generate_messages_eus
+[  0%] Built target std_msgs_generate_messages_cpp
+[  0%] Built target tf2_msgs_generate_messages_cpp
+[  0%] Built target geometry_msgs_generate_messages_lisp
+[  0%] Built target tf_generate_messages_cpp
+[  0%] Built target std_msgs_generate_messages_nodejs
+[  0%] Built target geometry_msgs_generate_messages_eus
+[  0%] Built target actionlib_msgs_generate_messages_eus
+[  0%] Built target tf_generate_messages_eus
+[  0%] Built target rosgraph_msgs_generate_messages_lisp
+[  0%] Built target roscpp_generate_messages_cpp
+[  0%] Built target rosgraph_msgs_generate_messages_py
+[  0%] Built target geometry_msgs_generate_messages_py
+[  0%] Built target tf2_msgs_generate_messages_eus
+[  0%] Built target nav_msgs_generate_messages_cpp
+[  0%] Built target rosgraph_msgs_generate_messages_eus
+[  0%] Built target sensor_msgs_generate_messages_py
+[  0%] Built target nav_msgs_generate_messages_lisp
+[  0%] Built target actionlib_msgs_generate_messages_cpp
+[  0%] Built target std_msgs_generate_messages_lisp
+[  0%] Built target geometry_msgs_generate_messages_nodejs
+[  0%] Built target geometry_msgs_generate_messages_cpp
+[  0%] Built target tf2_msgs_generate_messages_py
+[  0%] Built target roscpp_generate_messages_nodejs
+[  0%] Built target actionlib_msgs_generate_messages_nodejs
+[  0%] Built target roscpp_generate_messages_py
+[  0%] Built target actionlib_msgs_generate_messages_lisp
+[  0%] Built target std_msgs_generate_messages_eus
+[  0%] Built target tf_generate_messages_py
+[  0%] Built target actionlib_generate_messages_eus
+[  0%] Built target rosgraph_msgs_generate_messages_cpp
+[  0%] Built target nav_msgs_generate_messages_py
+[  0%] Built target tf_generate_messages_lisp
+[  0%] Built target nav_msgs_generate_messages_nodejs
+[  0%] Built target tf_generate_messages_nodejs
+[  0%] Built target sensor_msgs_generate_messages_eus
+[  0%] Built target sensor_msgs_generate_messages_cpp
+[  0%] Built target sensor_msgs_generate_messages_lisp
+[  0%] Built target sensor_msgs_generate_messages_nodejs
+[  0%] Built target actionlib_generate_messages_nodejs
+[  0%] Built target tf2_msgs_generate_messages_lisp
+[ 50%] [32m[1mLinking CXX executable /home/ubuntu/Documents/Robotics/devel/.private/second_project/lib/second_project/tf_publisher[0m
+/usr/bin/ld: CMakeFiles/tf_publisher.dir/src/tf_publisher.cpp.o: in function `odometryCallback(boost::shared_ptr<nav_msgs::Odometry_<std::allocator<void> > const> const&)':
+tf_publisher.cpp:(.text+0x7c): undefined reference to `tf::TransformBroadcaster::TransformBroadcaster()'
+/usr/bin/ld: tf_publisher.cpp:(.text+0x1f5): undefined reference to `ros::Time::now()'
+/usr/bin/ld: tf_publisher.cpp:(.text+0x240): undefined reference to `tf::TransformBroadcaster::sendTransform(tf::StampedTransform const&)'
+/usr/bin/ld: CMakeFiles/tf_publisher.dir/src/tf_publisher.cpp.o: in function `main':
+tf_publisher.cpp:(.text+0x3cc): undefined reference to `ros::init(int&, char**, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, unsigned int)'
+/usr/bin/ld: tf_publisher.cpp:(.text+0x46a): undefined reference to `ros::NodeHandle::NodeHandle(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::map<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > > const&)'
+/usr/bin/ld: tf_publisher.cpp:(.text+0x58b): undefined reference to `ros::spin()'
+/usr/bin/ld: tf_publisher.cpp:(.text+0x59f): undefined reference to `ros::Subscriber::~Subscriber()'
+/usr/bin/ld: tf_publisher.cpp:(.text+0x5ae): undefined reference to `ros::NodeHandle::~NodeHandle()'
+/usr/bin/ld: tf_publisher.cpp:(.text+0x686): undefined reference to `ros::Subscriber::~Subscriber()'
+/usr/bin/ld: tf_publisher.cpp:(.text+0x695): undefined reference to `ros::NodeHandle::~NodeHandle()'
+/usr/bin/ld: CMakeFiles/tf_publisher.dir/src/tf_publisher.cpp.o: in function `tf2_ros::TransformBroadcaster::~TransformBroadcaster()':
+tf_publisher.cpp:(.text._ZN7tf2_ros20TransformBroadcasterD2Ev[_ZN7tf2_ros20TransformBroadcasterD5Ev]+0x1e): undefined reference to `ros::Publisher::~Publisher()'
+/usr/bin/ld: tf_publisher.cpp:(.text._ZN7tf2_ros20TransformBroadcasterD2Ev[_ZN7tf2_ros20TransformBroadcasterD5Ev]+0x2a): undefined reference to `ros::NodeHandle::~NodeHandle()'
+/usr/bin/ld: CMakeFiles/tf_publisher.dir/src/tf_publisher.cpp.o: in function `ros::Subscriber ros::NodeHandle::subscribe<nav_msgs::Odometry_<std::allocator<void> > >(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, unsigned int, void (*)(boost::shared_ptr<nav_msgs::Odometry_<std::allocator<void> > const> const&), ros::TransportHints const&)':
+tf_publisher.cpp:(.text._ZN3ros10NodeHandle9subscribeIN8nav_msgs9Odometry_ISaIvEEEEENS_10SubscriberERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEjPFvRKN5boost10shared_ptrIKT_EEERKNS_14TransportHintsE[_ZN3ros10NodeHandle9subscribeIN8nav_msgs9Odometry_ISaIvEEEEENS_10SubscriberERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEjPFvRKN5boost10shared_ptrIKT_EEERKNS_14TransportHintsE]+0x110): undefined reference to `ros::NodeHandle::subscribe(ros::SubscribeOptions&)'
+/usr/bin/ld: CMakeFiles/tf_publisher.dir/src/tf_publisher.cpp.o: in function `ros::SubscriptionCallbackHelperT<boost::shared_ptr<nav_msgs::Odometry_<std::allocator<void> > const> const&, void>::deserialize(ros::SubscriptionCallbackHelperDeserializeParams const&)':
+tf_publisher.cpp:(.text._ZN3ros27SubscriptionCallbackHelperTIRKN5boost10shared_ptrIKN8nav_msgs9Odometry_ISaIvEEEEEvE11deserializeERKNS_43SubscriptionCallbackHelperDeserializeParamsE[_ZN3ros27SubscriptionCallbackHelperTIRKN5boost10shared_ptrIKN8nav_msgs9Odometry_ISaIvEEEEEvE11deserializeERKNS_43SubscriptionCallbackHelperDeserializeParamsE]+0x65): undefined reference to `ros::console::g_initialized'
+/usr/bin/ld: tf_publisher.cpp:(.text._ZN3ros27SubscriptionCallbackHelperTIRKN5boost10shared_ptrIKN8nav_msgs9Odometry_ISaIvEEEEEvE11deserializeERKNS_43SubscriptionCallbackHelperDeserializeParamsE[_ZN3ros27SubscriptionCallbackHelperTIRKN5boost10shared_ptrIKN8nav_msgs9Odometry_ISaIvEEEEEvE11deserializeERKNS_43SubscriptionCallbackHelperDeserializeParamsE]+0x75): undefined reference to `ros::console::initialize()'
+/usr/bin/ld: tf_publisher.cpp:(.text._ZN3ros27SubscriptionCallbackHelperTIRKN5boost10shared_ptrIKN8nav_msgs9Odometry_ISaIvEEEEEvE11deserializeERKNS_43SubscriptionCallbackHelperDeserializeParamsE[_ZN3ros27SubscriptionCallbackHelperTIRKN5boost10shared_ptrIKN8nav_msgs9Odometry_ISaIvEEEEEvE11deserializeERKNS_43SubscriptionCallbackHelperDeserializeParamsE]+0xc2): undefined reference to `ros::console::initializeLogLocation(ros::console::LogLocation*, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, ros::console::levels::Level)'
+/usr/bin/ld: tf_publisher.cpp:(.text._ZN3ros27SubscriptionCallbackHelperTIRKN5boost10shared_ptrIKN8nav_msgs9Odometry_ISaIvEEEEEvE11deserializeERKNS_43SubscriptionCallbackHelperDeserializeParamsE[_ZN3ros27SubscriptionCallbackHelperTIRKN5boost10shared_ptrIKN8nav_msgs9Odometry_ISaIvEEEEEvE11deserializeERKNS_43SubscriptionCallbackHelperDeserializeParamsE]+0xfe): undefined reference to `ros::console::setLogLocationLevel(ros::console::LogLocation*, ros::console::levels::Level)'
+/usr/bin/ld: tf_publisher.cpp:(.text._ZN3ros27SubscriptionCallbackHelperTIRKN5boost10shared_ptrIKN8nav_msgs9Odometry_ISaIvEEEEEvE11deserializeERKNS_43SubscriptionCallbackHelperDeserializeParamsE[_ZN3ros27SubscriptionCallbackHelperTIRKN5boost10shared_ptrIKN8nav_msgs9Odometry_ISaIvEEEEEvE11deserializeERKNS_43SubscriptionCallbackHelperDeserializeParamsE]+0x10a): undefined reference to `ros::console::checkLogLocationEnabled(ros::console::LogLocation*)'
+/usr/bin/ld: tf_publisher.cpp:(.text._ZN3ros27SubscriptionCallbackHelperTIRKN5boost10shared_ptrIKN8nav_msgs9Odometry_ISaIvEEEEEvE11deserializeERKNS_43SubscriptionCallbackHelperDeserializeParamsE[_ZN3ros27SubscriptionCallbackHelperTIRKN5boost10shared_ptrIKN8nav_msgs9Odometry_ISaIvEEEEEvE11deserializeERKNS_43SubscriptionCallbackHelperDeserializeParamsE]+0x187): undefined reference to `ros::console::print(ros::console::FilterBase*, void*, ros::console::levels::Level, char const*, int, char const*, char const*, ...)'
+/usr/bin/ld: CMakeFiles/tf_publisher.dir/src/tf_publisher.cpp.o: in function `void ros::serialization::Serializer<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >::read<ros::serialization::IStream>(ros::serialization::IStream&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&)':
+tf_publisher.cpp:(.text._ZN3ros13serialization10SerializerINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEE4readINS0_7IStreamEEEvRT_RS7_[_ZN3ros13serialization10SerializerINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEE4readINS0_7IStreamEEEvRT_RS7_]+0x9e): undefined reference to `ros::serialization::throwStreamOverrun()'
+/usr/bin/ld: CMakeFiles/tf_publisher.dir/src/tf_publisher.cpp.o: in function `void ros::serialization::Serializer<unsigned int>::read<ros::serialization::IStream>(ros::serialization::IStream&, unsigned int&)':
+tf_publisher.cpp:(.text._ZN3ros13serialization10SerializerIjE4readINS0_7IStreamEEEvRT_Rj[_ZN3ros13serialization10SerializerIjE4readINS0_7IStreamEEEvRT_Rj]+0x57): undefined reference to `ros::serialization::throwStreamOverrun()'
+/usr/bin/ld: CMakeFiles/tf_publisher.dir/src/tf_publisher.cpp.o: in function `void ros::serialization::ArraySerializer<double, 36ul, void>::read<ros::serialization::IStream>(ros::serialization::IStream&, boost::array<double, 36ul>&)':
+tf_publisher.cpp:(.text._ZN3ros13serialization15ArraySerializerIdLm36EvE4readINS0_7IStreamEEEvRT_RN5boost5arrayIdLm36EEE[_ZN3ros13serialization15ArraySerializerIdLm36EvE4readINS0_7IStreamEEEvRT_RN5boost5arrayIdLm36EEE]+0x5f): undefined reference to `ros::serialization::throwStreamOverrun()'
+/usr/bin/ld: CMakeFiles/tf_publisher.dir/src/tf_publisher.cpp.o: in function `void ros::serialization::Serializer<double>::read<ros::serialization::IStream>(ros::serialization::IStream&, double&)':
+tf_publisher.cpp:(.text._ZN3ros13serialization10SerializerIdE4readINS0_7IStreamEEEvRT_Rd[_ZN3ros13serialization10SerializerIdE4readINS0_7IStreamEEEvRT_Rd]+0x57): undefined reference to `ros::serialization::throwStreamOverrun()'
+collect2: error: ld returned 1 exit status
+make[2]: *** [CMakeFiles/tf_publisher.dir/build.make:84: /home/ubuntu/Documents/Robotics/devel/.private/second_project/lib/second_project/tf_publisher] Error 1
+make[1]: *** [CMakeFiles/Makefile2:457: CMakeFiles/tf_publisher.dir/all] Error 2
+make: *** [Makefile:141: all] Error 2

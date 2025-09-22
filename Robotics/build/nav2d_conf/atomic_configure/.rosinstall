@@ -1,0 +1,2 @@
+- setup-file:
+    local-name: /home/ubuntu/Documents/Robotics/devel/.private/nav2d_conf/setup.sh

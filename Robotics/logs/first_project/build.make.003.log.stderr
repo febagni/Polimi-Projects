@@ -1,0 +1,129 @@
+[01m[K/home/ubuntu/Documents/Robotics/src/first_project/src/odom_node.cpp:[m[K In constructor ‘[01m[Kpub_sub::pub_sub()[m[K’:
+[01m[K/home/ubuntu/Documents/Robotics/src/first_project/src/odom_node.cpp:46:75:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kros::NodeHandle::advertiseService(const char [12], pub_sub::pub_sub()::<lambda(first_project::ResetOdom::Response&)>&)[m[K’
+   46 |         reset_service = n.advertiseService("/reset_odom", service_callback[01;31m[K)[m[K;
+      |                                                                           [01;31m[K^[m[K
+In file included from [01m[K/opt/ros/noetic/include/ros/ros.h:45[m[K,
+                 from [01m[K/home/ubuntu/Documents/Robotics/src/first_project/src/odom_node.cpp:1[m[K:
+[01m[K/opt/ros/noetic/include/ros/node_handle.h:879:17:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class T, class MReq, class MRes> ros::ServiceServer ros::NodeHandle::advertiseService(const string&, bool (T::*)(MReq&, MRes&), T*)[m[K’
+  879 |   ServiceServer [01;36m[KadvertiseService[m[K(const std::string& service, bool(T::*srv_func)(MReq &, MRes &), T *obj)
+      |                 [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/ros/node_handle.h:879:17:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/ubuntu/Documents/Robotics/src/first_project/src/odom_node.cpp:46:75:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kbool (T::*)(MReq&, MRes&)[m[K’ and ‘[01m[Kpub_sub::pub_sub()::<lambda(first_project::ResetOdom::Response&)>[m[K’
+   46 |         reset_service = n.advertiseService("/reset_odom", service_callback[01;36m[K)[m[K;
+      |                                                                           [01;36m[K^[m[K
+In file included from [01m[K/opt/ros/noetic/include/ros/ros.h:45[m[K,
+                 from [01m[K/home/ubuntu/Documents/Robotics/src/first_project/src/odom_node.cpp:1[m[K:
+[01m[K/opt/ros/noetic/include/ros/node_handle.h:924:17:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class T, class MReq, class MRes> ros::ServiceServer ros::NodeHandle::advertiseService(const string&, bool (T::*)(ros::ServiceEvent<MReq, MRes>&), T*)[m[K’
+  924 |   ServiceServer [01;36m[KadvertiseService[m[K(const std::string& service, bool(T::*srv_func)(ServiceEvent<MReq, MRes>&), T *obj)
+      |                 [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/ros/node_handle.h:924:17:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/ubuntu/Documents/Robotics/src/first_project/src/odom_node.cpp:46:75:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kbool (T::*)(ros::ServiceEvent<MReq, MRes>&)[m[K’ and ‘[01m[Kpub_sub::pub_sub()::<lambda(first_project::ResetOdom::Response&)>[m[K’
+   46 |         reset_service = n.advertiseService("/reset_odom", service_callback[01;36m[K)[m[K;
+      |                                                                           [01;36m[K^[m[K
+In file included from [01m[K/opt/ros/noetic/include/ros/ros.h:45[m[K,
+                 from [01m[K/home/ubuntu/Documents/Robotics/src/first_project/src/odom_node.cpp:1[m[K:
+[01m[K/opt/ros/noetic/include/ros/node_handle.h:970:17:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class T, class MReq, class MRes> ros::ServiceServer ros::NodeHandle::advertiseService(const string&, bool (T::*)(MReq&, MRes&), const boost::shared_ptr<X>&)[m[K’
+  970 |   ServiceServer [01;36m[KadvertiseService[m[K(const std::string& service, bool(T::*srv_func)(MReq &, MRes &), const boost::shared_ptr<T>& obj)
+      |                 [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/ros/node_handle.h:970:17:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/ubuntu/Documents/Robotics/src/first_project/src/odom_node.cpp:46:75:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kbool (T::*)(MReq&, MRes&)[m[K’ and ‘[01m[Kpub_sub::pub_sub()::<lambda(first_project::ResetOdom::Response&)>[m[K’
+   46 |         reset_service = n.advertiseService("/reset_odom", service_callback[01;36m[K)[m[K;
+      |                                                                           [01;36m[K^[m[K
+In file included from [01m[K/opt/ros/noetic/include/ros/ros.h:45[m[K,
+                 from [01m[K/home/ubuntu/Documents/Robotics/src/first_project/src/odom_node.cpp:1[m[K:
+[01m[K/opt/ros/noetic/include/ros/node_handle.h:1017:17:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class T, class MReq, class MRes> ros::ServiceServer ros::NodeHandle::advertiseService(const string&, bool (T::*)(ros::ServiceEvent<MReq, MRes>&), const boost::shared_ptr<X>&)[m[K’
+ 1017 |   ServiceServer [01;36m[KadvertiseService[m[K(const std::string& service, bool(T::*srv_func)(ServiceEvent<MReq, MRes>&), const boost::shared_ptr<T>& obj)
+      |                 [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/ros/node_handle.h:1017:17:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/ubuntu/Documents/Robotics/src/first_project/src/odom_node.cpp:46:75:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kbool (T::*)(ros::ServiceEvent<MReq, MRes>&)[m[K’ and ‘[01m[Kpub_sub::pub_sub()::<lambda(first_project::ResetOdom::Response&)>[m[K’
+   46 |         reset_service = n.advertiseService("/reset_odom", service_callback[01;36m[K)[m[K;
+      |                                                                           [01;36m[K^[m[K
+In file included from [01m[K/opt/ros/noetic/include/ros/ros.h:45[m[K,
+                 from [01m[K/home/ubuntu/Documents/Robotics/src/first_project/src/odom_node.cpp:1[m[K:
+[01m[K/opt/ros/noetic/include/ros/node_handle.h:1061:17:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MReq, class MRes> ros::ServiceServer ros::NodeHandle::advertiseService(const string&, bool (*)(MReq&, MRes&))[m[K’
+ 1061 |   ServiceServer [01;36m[KadvertiseService[m[K(const std::string& service, bool(*srv_func)(MReq&, MRes&))
+      |                 [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/ros/node_handle.h:1061:17:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/ubuntu/Documents/Robotics/src/first_project/src/odom_node.cpp:46:75:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kbool (*)(MReq&, MRes&)[m[K’ and ‘[01m[Kpub_sub::pub_sub()::<lambda(first_project::ResetOdom::Response&)>[m[K’
+   46 |         reset_service = n.advertiseService("/reset_odom", service_callback[01;36m[K)[m[K;
+      |                                                                           [01;36m[K^[m[K
+In file included from [01m[K/opt/ros/noetic/include/ros/ros.h:45[m[K,
+                 from [01m[K/home/ubuntu/Documents/Robotics/src/first_project/src/odom_node.cpp:1[m[K:
+[01m[K/opt/ros/noetic/include/ros/node_handle.h:1104:17:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MReq, class MRes> ros::ServiceServer ros::NodeHandle::advertiseService(const string&, bool (*)(ros::ServiceEvent<MReq, MRes>&))[m[K’
+ 1104 |   ServiceServer [01;36m[KadvertiseService[m[K(const std::string& service, bool(*srv_func)(ServiceEvent<MReq, MRes>&))
+      |                 [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/ros/node_handle.h:1104:17:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/ubuntu/Documents/Robotics/src/first_project/src/odom_node.cpp:46:75:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kbool (*)(ros::ServiceEvent<MReq, MRes>&)[m[K’ and ‘[01m[Kpub_sub::pub_sub()::<lambda(first_project::ResetOdom::Response&)>[m[K’
+   46 |         reset_service = n.advertiseService("/reset_odom", service_callback[01;36m[K)[m[K;
+      |                                                                           [01;36m[K^[m[K
+In file included from [01m[K/opt/ros/noetic/include/ros/ros.h:45[m[K,
+                 from [01m[K/home/ubuntu/Documents/Robotics/src/first_project/src/odom_node.cpp:1[m[K:
+[01m[K/opt/ros/noetic/include/ros/node_handle.h:1145:17:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MReq, class MRes> ros::ServiceServer ros::NodeHandle::advertiseService(const string&, const boost::function<bool(MReq&, MRes&)>&, const VoidConstPtr&)[m[K’
+ 1145 |   ServiceServer [01;36m[KadvertiseService[m[K(const std::string& service, const boost::function<bool(MReq&, MRes&)>& callback,
+      |                 [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/ros/node_handle.h:1145:17:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/ubuntu/Documents/Robotics/src/first_project/src/odom_node.cpp:46:75:[m[K [01;36m[Knote: [m[K  ‘[01m[Kpub_sub::pub_sub()::<lambda(first_project::ResetOdom::Response&)>[m[K’ is not derived from ‘[01m[Kconst boost::function<bool(MReq&, MRes&)>[m[K’
+   46 |         reset_service = n.advertiseService("/reset_odom", service_callback[01;36m[K)[m[K;
+      |                                                                           [01;36m[K^[m[K
+In file included from [01m[K/opt/ros/noetic/include/ros/ros.h:45[m[K,
+                 from [01m[K/home/ubuntu/Documents/Robotics/src/first_project/src/odom_node.cpp:1[m[K:
+[01m[K/opt/ros/noetic/include/ros/node_handle.h:1190:17:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class S> ros::ServiceServer ros::NodeHandle::advertiseService(const string&, const boost::function<bool(S&)>&, const VoidConstPtr&)[m[K’
+ 1190 |   ServiceServer [01;36m[KadvertiseService[m[K(const std::string& service, const boost::function<bool(S&)>& callback,
+      |                 [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/ros/node_handle.h:1190:17:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/ubuntu/Documents/Robotics/src/first_project/src/odom_node.cpp:46:75:[m[K [01;36m[Knote: [m[K  ‘[01m[Kpub_sub::pub_sub()::<lambda(first_project::ResetOdom::Response&)>[m[K’ is not derived from ‘[01m[Kconst boost::function<bool(S&)>[m[K’
+   46 |         reset_service = n.advertiseService("/reset_odom", service_callback[01;36m[K)[m[K;
+      |                                                                           [01;36m[K^[m[K
+In file included from [01m[K/opt/ros/noetic/include/ros/ros.h:45[m[K,
+                 from [01m[K/home/ubuntu/Documents/Robotics/src/first_project/src/odom_node.cpp:1[m[K:
+[01m[K/opt/ros/noetic/include/ros/node_handle.h:1222:17:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kros::ServiceServer ros::NodeHandle::advertiseService(ros::AdvertiseServiceOptions&)[m[K’
+ 1222 |   ServiceServer [01;36m[KadvertiseService[m[K(AdvertiseServiceOptions& ops);
+      |                 [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/ros/node_handle.h:1222:17:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 2 provided
+In file included from [01m[K/opt/ros/noetic/include/ros/ros.h:40[m[K,
+                 from [01m[K/home/ubuntu/Documents/Robotics/src/first_project/src/odom_node.cpp:1[m[K:
+[01m[K/home/ubuntu/Documents/Robotics/src/first_project/src/odom_node.cpp:[m[K In member function ‘[01m[Kbool pub_sub::reset_odom(first_project::ResetOdom::Response&)[m[K’:
+[01m[K/home/ubuntu/Documents/Robotics/src/first_project/src/odom_node.cpp:59:18:[m[K [01;35m[Kwarning: [m[Kunknown conversion type character ‘[01m[Kb[m[K’ in format [[01;35m[K-Wformat=[m[K]
+   59 |         ROS_INFO([01;35m[K"RESSETED: [%b]"[m[K, (bool)res.resetted);
+      |                  [01;35m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/ros/console.h:351:165:[m[K [01;36m[Knote: [m[Kin definition of macro ‘[01m[KROSCONSOLE_PRINT_AT_LOCATION_WITH_FILTER[m[K’
+  351 |     ::ros::console::print(filter, __rosconsole_define_location__loc.logger_, __rosconsole_define_location__loc.level_, __FILE__, __LINE__, __ROSCONSOLE_FUNCTION__, [01;36m[K__VA_ARGS__[m[K)
+      |                                                                                                                                                                     [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/ros/console.h:390:7:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KROSCONSOLE_PRINT_AT_LOCATION[m[K’
+  390 |       [01;36m[KROSCONSOLE_PRINT_AT_LOCATION[m[K(__VA_ARGS__); \
+      |       [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/ros/console.h:575:35:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KROS_LOG_COND[m[K’
+  575 | #define ROS_LOG(level, name, ...) [01;36m[KROS_LOG_COND[m[K(true, level, name, __VA_ARGS__)
+      |                                   [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/rosconsole/macros_generated.h:110:23:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KROS_LOG[m[K’
+  110 | #define ROS_INFO(...) [01;36m[KROS_LOG[m[K(::ros::console::levels::Info, ROSCONSOLE_DEFAULT_NAME, __VA_ARGS__)
+      |                       [01;36m[K^~~~~~~[m[K
+[01m[K/home/ubuntu/Documents/Robotics/src/first_project/src/odom_node.cpp:59:9:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KROS_INFO[m[K’
+   59 |         [01;36m[KROS_INFO[m[K("RESSETED: [%b]", (bool)res.resetted);
+      |         [01;36m[K^~~~~~~~[m[K
+[01m[K/home/ubuntu/Documents/Robotics/src/first_project/src/odom_node.cpp:59:31:[m[K [01;36m[Knote: [m[Kformat string is defined here
+   59 |         ROS_INFO("RESSETED: [%[01;36m[Kb[m[K]", (bool)res.resetted);
+      |                               [01;36m[K^[m[K
+In file included from [01m[K/opt/ros/noetic/include/ros/ros.h:40[m[K,
+                 from [01m[K/home/ubuntu/Documents/Robotics/src/first_project/src/odom_node.cpp:1[m[K:
+[01m[K/home/ubuntu/Documents/Robotics/src/first_project/src/odom_node.cpp:59:18:[m[K [01;35m[Kwarning: [m[Ktoo many arguments for format [[01;35m[K-Wformat-extra-args[m[K]
+   59 |         ROS_INFO([01;35m[K"RESSETED: [%b]"[m[K, (bool)res.resetted);
+      |                  [01;35m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/ros/console.h:351:165:[m[K [01;36m[Knote: [m[Kin definition of macro ‘[01m[KROSCONSOLE_PRINT_AT_LOCATION_WITH_FILTER[m[K’
+  351 |     ::ros::console::print(filter, __rosconsole_define_location__loc.logger_, __rosconsole_define_location__loc.level_, __FILE__, __LINE__, __ROSCONSOLE_FUNCTION__, [01;36m[K__VA_ARGS__[m[K)
+      |                                                                                                                                                                     [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/ros/console.h:390:7:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KROSCONSOLE_PRINT_AT_LOCATION[m[K’
+  390 |       [01;36m[KROSCONSOLE_PRINT_AT_LOCATION[m[K(__VA_ARGS__); \
+      |       [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/ros/console.h:575:35:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KROS_LOG_COND[m[K’
+  575 | #define ROS_LOG(level, name, ...) [01;36m[KROS_LOG_COND[m[K(true, level, name, __VA_ARGS__)
+      |                                   [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/rosconsole/macros_generated.h:110:23:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KROS_LOG[m[K’
+  110 | #define ROS_INFO(...) [01;36m[KROS_LOG[m[K(::ros::console::levels::Info, ROSCONSOLE_DEFAULT_NAME, __VA_ARGS__)
+      |                       [01;36m[K^~~~~~~[m[K
+[01m[K/home/ubuntu/Documents/Robotics/src/first_project/src/odom_node.cpp:59:9:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KROS_INFO[m[K’
+   59 |         [01;36m[KROS_INFO[m[K("RESSETED: [%b]", (bool)res.resetted);
+      |         [01;36m[K^~~~~~~~[m[K
+make[2]: *** [CMakeFiles/odom_node.dir/build.make:63: CMakeFiles/odom_node.dir/src/odom_node.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:258: CMakeFiles/odom_node.dir/all] Error 2
+make: *** [Makefile:141: all] Error 2

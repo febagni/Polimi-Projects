@@ -1,0 +1,5 @@
+[31m[1mCMake Error[0m at /home/ubuntu/Documents/Robotics/src/second_project/CMakeLists.txt:6 (catkin_package):
+  Unknown CMake command "catkin_package".
+
+
+make: *** [Makefile:1078: cmake_check_build_system] Error 1

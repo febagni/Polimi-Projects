@@ -1,0 +1,6 @@
+devel_space: /home/ubuntu/Documents/Robotics/devel
+install: false
+install_space: /home/ubuntu/Documents/Robotics/install
+profile: default
+source_space: /home/ubuntu/Documents/Robotics/src
+workspace: /home/ubuntu/Documents/Robotics

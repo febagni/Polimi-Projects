@@ -1,0 +1,8 @@
+prefix=/home/ubuntu/Documents/Robotics/install
+
+Name: 3d_lidar
+Description: Description of 3d_lidar
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

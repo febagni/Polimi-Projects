@@ -1,0 +1,6 @@
+kiss-icp/ros
+/home/ubuntu/Documents/Robotics/devel/.private/kiss_icp/cmake.lock /home/ubuntu/Documents/Robotics/devel/./cmake.lock
+/home/ubuntu/Documents/Robotics/devel/.private/kiss_icp/lib/kiss_icp/odometry_node /home/ubuntu/Documents/Robotics/devel/lib/kiss_icp/odometry_node
+/home/ubuntu/Documents/Robotics/devel/.private/kiss_icp/lib/pkgconfig/kiss_icp.pc /home/ubuntu/Documents/Robotics/devel/lib/pkgconfig/kiss_icp.pc
+/home/ubuntu/Documents/Robotics/devel/.private/kiss_icp/share/kiss_icp/cmake/kiss_icpConfig.cmake /home/ubuntu/Documents/Robotics/devel/share/kiss_icp/cmake/kiss_icpConfig.cmake
+/home/ubuntu/Documents/Robotics/devel/.private/kiss_icp/share/kiss_icp/cmake/kiss_icpConfig-version.cmake /home/ubuntu/Documents/Robotics/devel/share/kiss_icp/cmake/kiss_icpConfig-version.cmake

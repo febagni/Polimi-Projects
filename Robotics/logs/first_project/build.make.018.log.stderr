@@ -1,0 +1,13 @@
+[01m[K/home/ubuntu/Documents/Robotics/src/first_project/src/odom_node.cpp:[m[K In member function ‘[01m[Kvoid odom_calculator::publish_odom()[m[K’:
+[01m[K/home/ubuntu/Documents/Robotics/src/first_project/src/odom_node.cpp:128:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kodom_pub[m[K’ was not declared in this scope; did you mean ‘[01m[Kodom_pub_[m[K’?
+  128 |             [01;31m[Kodom_pub[m[K.publish(odom);
+      |             [01;31m[K^~~~~~~~[m[K
+      |             [32m[Kodom_pub_[m[K
+[01m[K/home/ubuntu/Documents/Robotics/src/first_project/src/odom_node.cpp:[m[K In member function ‘[01m[Kvoid odom_calculator::publish_custom_odom()[m[K’:
+[01m[K/home/ubuntu/Documents/Robotics/src/first_project/src/odom_node.cpp:140:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kcustom_odom_pub[m[K’ was not declared in this scope; did you mean ‘[01m[Kcustom_odom_pub_[m[K’?
+  140 |             [01;31m[Kcustom_odom_pub[m[K.publish(custom_odom_msg);
+      |             [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |             [32m[Kcustom_odom_pub_[m[K
+make[2]: *** [CMakeFiles/odom_node.dir/build.make:63: CMakeFiles/odom_node.dir/src/odom_node.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:258: CMakeFiles/odom_node.dir/all] Error 2
+make: *** [Makefile:141: all] Error 2

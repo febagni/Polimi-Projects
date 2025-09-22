@@ -1,0 +1,8 @@
+prefix=/home/ubuntu/Documents/Robotics/devel/.private/gmapping_demos
+
+Name: gmapping_demos
+Description: Description of gmapping_demos
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 
